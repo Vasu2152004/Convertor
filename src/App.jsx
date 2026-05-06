@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import InputBox from './components/input'
+import InputBox from './components/Input'
 import useCurrencyInfo from './hooks/usecurrencyinfo'
 
 import './App.css'
